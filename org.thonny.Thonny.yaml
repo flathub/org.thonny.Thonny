@@ -54,8 +54,8 @@ modules:
           - /man
         sources:
           - type: archive
-            url: https://sourceforge.net/projects/tcl/files/Tcl/9.0.4/tcl9.0.4-src.tar.gz
-            sha256: d0aed49230bc02a65c1e0229e65f34590a4b037ec40d546f32573b467f7551ea
+            url: https://sourceforge.net/projects/tcl/files/Tcl/9.0.5/tcl9.0.5-src.tar.gz
+            sha256: 30976086a2aa577dca715736085d089ba32b4171f4fdac1798e115cf1b4e678d
             x-checker-data:
               type: html
               url: https://sourceforge.net/projects/tcl/rss
@@ -72,8 +72,8 @@ modules:
           - /man
         sources:
           - type: archive
-            url: https://sourceforge.net/projects/tcl/files/Tcl/9.0.4/tk9.0.4-src.tar.gz
-            sha256: d7a146d2917eb8b5cc95276dbf0e3d03c7464d2b19c1675357857c989301dbb4
+            url: https://sourceforge.net/projects/tcl/files/Tcl/9.0.5/tk9.0.5-src.tar.gz
+            sha256: 89034276e316d4b0df9c94f3e7437e574d574751fc74880fc8bf0fffed69c629
             x-checker-data:
               type: html
               url: https://sourceforge.net/projects/tcl/rss
